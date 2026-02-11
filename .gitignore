@@ -1,0 +1,22 @@
+# === Auto-generated / transient ===
+debug/
+file-history/
+history.jsonl
+ide/
+paste-cache/
+plans/
+session-env/
+shell-snapshots/
+stats-cache.json
+tasks/
+teams/
+todos/
+
+# === Sensitive / local-only ===
+projects/
+settings.local.json
+
+# === OS junk ===
+.DS_Store
+._*
+plugins/
